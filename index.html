@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoomSplit Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+        <div class="container">
+            <form>
+            <h1>🏠 RoomSplit Calculator</h1>
+            <div class="field">
+                <p>Number of roommates</p>
+                <input type="number" id="roommates" placeholder="How many people?" />
+            
+                <p>Rent (€)</p>
+                <input type="number" id="rent" placeholder="Rent amount"/>
+            
+                <p>Electricity (€)</p>
+                <input type="number" id="electricity" placeholder="Electricity bill" />
+               
+            
+                <p>Internet (€)</p>
+                <input type="number" id="internet" placeholder="Internet" />
+            
+
+                <p>Extra costs (€)</p>
+                <input type="number" id="extras" placeholder="Extra costs" />
+            </div>
+            <button id="btn">Calculate</button>
+            </form>
+     <div id="showTablAmoundToPay">
+            <div id="billSplit">
+            <p>Bill Split</p>
+            <span>€</span>
+            <span id="dividedBill"></span>
+            <span>per person</span>
+        </div>
+        <div id="totalBill">
+            <p>Household</p>
+            <span>€</span>
+            <span id="dividedHoushold"></span>
+            <span>per person</span>
+        </div>
+        <div id="totalAmound">
+            <p>Total</p>
+            <span>€</span>
+            <span id="billAndHosholder"></span>
+            <span>per person</span>
+        </div>
+     </div>
+       
+            
+        
+     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  
+    <script src="index.js"></script>
+</body>
+</html>
